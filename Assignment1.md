@@ -1,1 +1,1 @@
-![Assignment1]https://github.com/ginasun28/CST2107/blob/main/assignment/assignment1/public/Assignment1.png
+![Assignment1](https://github.com/ginasun28/CST2107/blob/main/assignment/assignment1/public/Assignment1.png)
